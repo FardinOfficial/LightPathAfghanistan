@@ -733,6 +733,18 @@ main > section[id] { scroll-margin-top: 70px; }
 }
 .team-board-quote span { color: var(--field-accent); }
 
+.team-finance { background: var(--field-paper); }
+.team-finance-grid {
+  display: grid;
+  align-items: center;
+  gap: clamp(2.5rem, 5vw, 5.5rem);
+}
+.team-finance-photo {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  max-width: 440px;
+}
+
 .team-leadership { background: var(--field-paper); }
 .team-coordination { background: #eae7db; }
 
@@ -845,6 +857,8 @@ main > section[id] { scroll-margin-top: 70px; }
   .team-purpose-grid { grid-template-columns: 1.1fr 0.9fr; }
   .team-board-grid { grid-template-columns: 0.85fr 1.15fr; }
   .team-board-photo { max-width: none; }
+  .team-finance-grid { grid-template-columns: 0.85fr 1.15fr; }
+  .team-finance-photo { max-width: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .team-scroll svg { animation: none; }

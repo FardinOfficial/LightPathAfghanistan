@@ -59,3 +59,8 @@
 - The organization supplied five new field photographs (library reading, classroom, field conversation, children with books, community visit). These replaced the earlier branded graphics sourced from the website, including the library banner that carried an obsolete email address.
 - The new images are published with factual captions and alt text; no new claims about dates, locations or numbers were added.
 - The social sharing image was regenerated from the new classroom photograph, and the header, footer and favicon use the updated official emblem supplied by the organization.
+
+## Finance Officer — 29 November 2026
+
+- Walid Ahmad Yousofzai was added as Finance Officer with a dedicated Finance & Administration section on the Our Team page. The title and biography were supplied directly by the organization and published as provided.
+- The portrait is stored at `public/images/team/07-walid-yousofzai.jpeg` as supplied.

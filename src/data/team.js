@@ -82,6 +82,16 @@ export const BOARD = [
   },
 ]
 
+export const FINANCE = [
+  {
+    id: 'walid-ahmad-yousofzai',
+    name: 'Walid Ahmad Yousofzai',
+    role: 'Finance Officer',
+    photoBase: '/images/team/07-walid-yousofzai',
+    bio: "Walid Ahmad Yousofzai serves as Finance Officer at Light Path Afghanistan, supporting the organization's financial operations, financial documentation, and administrative coordination. He contributes to maintaining financial accuracy, accountability, and transparency while supporting the organization's operational and institutional objectives.",
+  },
+]
+
 export const LEADERSHIP = TEAM.filter((member) => member.group === 'leadership')
 export const TEAM_MEMBERS = [
   TEAM.find((member) => member.id === 'ismatullah-khan-pazhwak'),

@@ -3,7 +3,7 @@ import { ArrowDown, ArrowUpRight, ExternalLink } from 'lucide-react'
 import AnimatedText from '../components/AnimatedText'
 import Photo from '../components/Photo'
 import TeamPortrait from '../components/TeamPortrait'
-import { BOARD, LEADERSHIP, TEAM_MEMBERS, TEAM_SOURCES } from '../data/team'
+import { BOARD, FINANCE, LEADERSHIP, TEAM_MEMBERS, TEAM_SOURCES } from '../data/team'
 
 function PortraitCaption({ member, index, large = false }) {
   return (
@@ -107,7 +107,22 @@ export default function Team() {
         </div>
       </section>
 
-      {/* 4 — Team & Coordination */}
+      {/* 4 — Finance & Administration */}
+      <section className="team-finance section-pad" id="finance">
+        <div className="shell team-finance-grid">
+          <TeamPortrait member={FINANCE[0]} className="team-finance-photo" objectPosition="center 28%" />
+          <div data-reveal-left>
+            <p className="eyebrow">Finance &amp; administration</p>
+            <h2 className="display-lg mt-5 text-forest">Keeping the work accountable.</h2>
+            <div className="hairline mt-8" aria-hidden="true" />
+            <p className="team-role mt-7">{FINANCE[0].role}</p>
+            <h3 className="team-name-large mt-2 text-forest">{FINANCE[0].name}</h3>
+            <p className="lede mt-6">{FINANCE[0].bio}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* 5 — Team & Coordination */}
       <section className="team-coordination section-pad" id="team">
         <div className="shell">
           <div className="team-section-head" data-reveal-left>
@@ -130,7 +145,7 @@ export default function Team() {
         </div>
       </section>
 
-      {/* 5 — Our Shared Purpose */}
+      {/* 6 — Our Shared Purpose */}
       <section className="team-purpose section-pad">
         <div className="shell team-purpose-grid">
           <Photo image="library-shelves" className="team-purpose-photo" showCaption objectPosition="center center" />
@@ -154,7 +169,7 @@ export default function Team() {
         </div>
       </section>
 
-      {/* 6 — Closing CTA */}
+      {/* 7 — Closing CTA */}
       <section className="team-cta">
         <div className="shell team-cta-inner" data-reveal>
           <div>

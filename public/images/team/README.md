@@ -12,6 +12,7 @@ Save the photographs here using these exact base names. Any common format works
 | 5 | `05-abdul-wasi-wahdat.jpg` | Abdul Wasi Wahdat |
 | 6 | `06-fardin-khan.jpg` | Fardin Khan |
 | 7 | `07-faisal-mahmoodi.jpg` | Faisal Mahmoodi — Chair, Board of Directors |
+| 8 | `07-walid-yousofzai.jpg` | Walid Ahmad Yousofzai — Finance Officer |
 
 Until a file is present, the page shows an elegant typographic placeholder with the
 person's initials — never a stock face or generated portrait.
