@@ -271,8 +271,29 @@
 
 /* Navigation header states */
 .site-header {
+  position: fixed;
+  inset-inline: 0;
+  inset-block-start: 0;
+  z-index: 80;
   height: var(--header-height);
   transition: height 0.4s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.4s, box-shadow 0.4s;
+}
+
+/* Desktop navigation: explicitly visible at/above the lg breakpoint.
+   Tailwind's hidden/lg:flex pair is kept; these rules harden it against
+   inherited opacity/transform states and keep links on a single line. */
+.site-header nav[aria-label='Main navigation'] {
+  position: relative;
+  z-index: 10;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none;
+}
+
+.site-header nav[aria-label='Main navigation'] a {
+  white-space: nowrap;
+  opacity: 1;
+  visibility: visible;
 }
 
 .site-header.header-solid {
@@ -299,8 +320,28 @@
 }
 
 .nav-underline:hover::after,
-.nav-underline[aria-current='page']::after {
+.nav-underline[aria-current='page']::after,
+.nav-underline:focus-visible::after {
   transform: scaleX(1);
+}
+
+/* Hero link: high-contrast on the dark photograph, including hover/focus. */
+.hero-team-link {
+  color: var(--field-accent);
+  border-color: rgb(219 234 148 / 0.6);
+  text-shadow: 0 1px 8px rgb(9 20 15 / 0.75);
+}
+
+.hero-team-link:hover,
+.hero-team-link:focus,
+.hero-team-link:focus-visible {
+  color: #fff;
+  border-color: #fff;
+}
+
+.hero-team-link:focus-visible {
+  outline: 2px solid var(--field-accent);
+  outline-offset: 5px;
 }
 
 [dir='rtl'] .nav-underline::after {

@@ -32,7 +32,7 @@ export default function Home() {
           <div className="field-hero-bottom" data-hero-fade>
             <div>
               <p>Light Path Afghanistan brings books and learning opportunities to underserved communities, with a focus on Loya Paktia.</p>
-              <Link to="/team" className="text-link mt-4">Meet the team <ArrowUpRight size={16} aria-hidden="true" /></Link>
+              <Link to="/team" className="text-link text-link-light hero-team-link mt-4">Meet the team <ArrowUpRight size={16} aria-hidden="true" /></Link>
             </div>
             <Link to="/programs" className="field-button">Explore our work <ArrowUpRight size={19} aria-hidden="true" /></Link>
             <a href="#classroom" className="field-down" aria-label="Read the classroom update"><ArrowDown size={22} aria-hidden="true" /></a>
